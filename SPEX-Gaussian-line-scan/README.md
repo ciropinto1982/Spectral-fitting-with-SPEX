@@ -37,3 +37,5 @@ Output files: results_gaus_1000kms.pdf, ...
 https://github.com/ciropinto1982/Spectral-fitting-with-SPEX/tree/master/SPEX-Gaussian-line-scan
 
 *License -* This public code was developed for and published in the paper Pinto et al. (2018a), DOI: 10.1093/mnras/sty231, arXiv: 1708.09422, bibcode: 2018MNRAS.476.1021P. You're recommended and kindly requested to refer to that paper when using this code.
+
+Note: the plotted significance will be the "single trial significance", which must take into account. In order to correct for the look-elsewhere effect you must run the identical scan shown above onto a sufficient amount of simulated spectral (e.g. > 3000 spectra to claim significances above 3 sigma, > 10000 for around 4 sigma). This is also discussed in many papers such as Pinto et al. 2020b, 2026a (https://arxiv.org/pdf/1911.09568, https://arxiv.org/pdf/2512.16522).
